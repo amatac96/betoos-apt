@@ -1,0 +1,23 @@
+Package: betoos-base
+Version: 1.0.0~alpha
+Architecture: all
+Maintainer: BetoOS <amatac96@users.noreply.github.com>
+Protected: yes
+Depends: base-files, bash, procps, iproute2, systemd, apt, ufw, unattended-upgrades
+Homepage: https://amatac96.github.io/betoos-apt/
+Priority: important
+Section: admin
+Filename: pool/main/b/betoos-base/betoos-base_1.0.0~alpha_all.deb
+Size: 17496
+SHA256: 53f9be32b95b5ee4640885fe3ec92d4aa4e00dbb7c59fbe78e01cbb9fcc23c9a
+SHA1: a984feaf901c1cdc74c5f1444b48bc816427aa1a
+MD5sum: 065c1739f940266312ba78695c1ea45f
+Description: BetoOS identity, base settings and the 'beto' command
+ Provides the BetoOS identity (os-release, banner, login screens and
+ boot menu), the 'beto' command line tool and the BetoOS base settings:
+ persistent logs capped at 500 MB, weekly SSD TRIM, automatic reboot
+ on kernel panic, automatic security updates and the BetoOS package
+ repository.
+ .
+ BetoOS — built on Debian.
+

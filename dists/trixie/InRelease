@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: BetoOS
+Label: BetoOS
+Codename: trixie
+Date: Sat, 12 Dec 2026 02:30:42 UTC
+Architectures: amd64
+Components: main
+Description: BetoOS packages
+MD5Sum:
+ 3e4bc8fac28c4ad20efe5e79b9e60f48 928 main/binary-amd64/Packages
+ 6f24df0c255e3eaf1d710b5338caf259 604 main/binary-amd64/Packages.gz
+ 80f65dfa423f9499573ed107b80628d9 94 main/binary-amd64/Release
+SHA1:
+ a2234d7bf4a203754ae772ecbe07dba590f11866 928 main/binary-amd64/Packages
+ 4e2692de5bbbc6f17447b0921c281641c76e5944 604 main/binary-amd64/Packages.gz
+ 883d13633266295702b8bd688998016ba59c68b6 94 main/binary-amd64/Release
+SHA256:
+ 3390728897cb22bc911ff5d057c4524905d4d84fe8b965d941c675f5349b0132 928 main/binary-amd64/Packages
+ f592144e7f7f6559a5b16ce3edea6f783efb0822d23c86c177e0b7cc06709133 604 main/binary-amd64/Packages.gz
+ 8e480eccbdfb0d046aee3dbdd1cea15f5fb3c2a5911d3e9ca2038578b683cb43 94 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEN64ZgTDMEVsbwTnrh+ylglHeeqUFAmscsdIACgkQh+ylglHe
+eqVeChAAp0JGG/hCwXmFZvyO8LSzh6lR18b/DbzVoDAMtm4OHuh02FenM2ZGeCZC
+A5rFe0/hX8cP72Wmr0uCjbj+fa9mXiXSj/4hUaQwuzpj+LPPbgz7WxrDJMD8hBm4
+AfW/rm2ICu/UWRDIbNrQ902Mcnf7PLNo/i8a3OOH9gkZwOMNrsaq99MnnhRlg9XO
+kcC78aoQVKCA0EMuQzgK2kALEpcPjDm0Svhv98mzdV7sIPpDQOGsUYvevuN4y7R8
+wJ53U3hVJ4Wc6f/Bmk/oHefHBFy3DVeKP5BIZyND/48tDOgxCNgnWPzgUdGSdP7q
+ZvpPOOzvvX0WsoUixznRXiQ2eWwtfT55xV8oMCfRGcyKF/J6HUKvRiMdY5f+nRCV
+p7A33keZOyQX4958avs8o3cF73zIwQj6aU6b08vwJNTp7jqja0jI2BmAL/s/H/SU
+oYdKQ3LWhWOdtngW3dczV7tuSMtd0Y2AUURVpsjLMo9mCephCo/8XIFiKeG31cLC
+jXZ5cMwHlk8HCLvb7E8cHJ4H2Hgaya5B9Asr/SwllFpCdWqNHMp3uby5JaeQVT13
+/C0SEPHrTFYaZ32WUPGFPBpRH8vo4tSFw0pe2iYtm26qYi7otBayE3Ls1uKnOaAj
+HL47AYuxkn9ZuTKoQaVIOr23SkY1gpbwPlBYxFIMFofc6zLhA88=
+=D3R/
+-----END PGP SIGNATURE-----

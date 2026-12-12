@@ -1,0 +1,5 @@
+Component: main
+Origin: BetoOS
+Label: BetoOS
+Architecture: amd64
+Description: BetoOS packages
