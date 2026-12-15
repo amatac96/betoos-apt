@@ -1,19 +1,19 @@
 Origin: BetoOS
 Label: BetoOS
 Codename: trixie
-Date: Tue, 15 Dec 2026 04:10:06 UTC
+Date: Tue, 15 Dec 2026 22:40:00 UTC
 Architectures: amd64
 Components: main
 Description: BetoOS packages
 MD5Sum:
- 44e2363368317d6ac482542b5e2d6323 936 main/binary-amd64/Packages
- 57619d267560ab86d4f6bd7140465e6f 607 main/binary-amd64/Packages.gz
+ 81f1d6fd60f9fac7e981e0de0ec00405 936 main/binary-amd64/Packages
+ bdc43c424452fc289c962e1d669fff8a 607 main/binary-amd64/Packages.gz
  80f65dfa423f9499573ed107b80628d9 94 main/binary-amd64/Release
 SHA1:
- fcd03ff6fe7287f29570c408a1b51a2dc099c99d 936 main/binary-amd64/Packages
- 2d40abaf10f2935e4bc8d88fe881f7124d30391a 607 main/binary-amd64/Packages.gz
+ bce71ac8f3a058384e2e59ff666eef6a3642d61e 936 main/binary-amd64/Packages
+ a8eaab858dfe6804b261591713c9c670963f47af 607 main/binary-amd64/Packages.gz
  883d13633266295702b8bd688998016ba59c68b6 94 main/binary-amd64/Release
 SHA256:
- 36357dfc7fb32060fc994dfb49f826cb72227792d9a9758150fb3356e7bea6ed 936 main/binary-amd64/Packages
- aa9fbcbd5675b30cc58c0fd690a8974f8b0dcd7dd99f50f4c6235da9379653f8 607 main/binary-amd64/Packages.gz
+ 2c98a79062e661508c09d5c13e59289affc9c7fb4be508d00edd1ee91732fb9c 936 main/binary-amd64/Packages
+ 8828c9582378b2723751a8cc28e6ed17a14a683caaef31a101db34507cd20ed0 607 main/binary-amd64/Packages.gz
  8e480eccbdfb0d046aee3dbdd1cea15f5fb3c2a5911d3e9ca2038578b683cb43 94 main/binary-amd64/Release
