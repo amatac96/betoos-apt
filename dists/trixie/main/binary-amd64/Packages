@@ -1,5 +1,5 @@
 Package: betoos-base
-Version: 1.1.0~beta.1
+Version: 1.1.0~beta.2
 Architecture: all
 Maintainer: BetoOS <amatac96@users.noreply.github.com>
 Protected: yes
@@ -7,11 +7,11 @@ Depends: base-files, bash, procps, iproute2, systemd, apt, ufw, unattended-upgra
 Homepage: https://amatac96.github.io/betoos-apt/
 Priority: important
 Section: admin
-Filename: pool/main/b/betoos-base/betoos-base_1.1.0~beta.1_all.deb
-Size: 29716
-SHA256: 4ff3124ea43d604754c19503e4325bfc3bb152430438987331cdaacbbb89b6f4
-SHA1: afd929bf37aa56e24684c9476799cd77eae9c8b1
-MD5sum: 6edd9c849936a19c6b8fcbd6a5421bb9
+Filename: pool/main/b/betoos-base/betoos-base_1.1.0~beta.2_all.deb
+Size: 35516
+SHA256: ee116fc815d8e826f1b7974d427dc9a110daf65365f34e0472833fd8767f55e6
+SHA1: e1a88e6f876b87133893c7f5ebdf60eb805b2d19
+MD5sum: 64f4e291a41ace57290b728678b7a255
 Description: BetoOS identity, base settings and the 'beto' command
  Provides the BetoOS identity (os-release, banner, login screens and
  boot menu), the 'beto' command line tool and the BetoOS base settings:
