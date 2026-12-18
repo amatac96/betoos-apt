@@ -4,35 +4,35 @@ Hash: SHA512
 Origin: BetoOS
 Label: BetoOS
 Codename: trixie
-Date: Fri, 18 Dec 2026 14:52:42 UTC
+Date: Fri, 18 Dec 2026 19:28:23 UTC
 Architectures: amd64
 Components: main
 Description: BetoOS packages
 MD5Sum:
- e0b155845dff573144a1198966b8d5db 971 main/binary-amd64/Packages
- 9b17ecda0849ff1054ef4a9cf9ac17bc 627 main/binary-amd64/Packages.gz
+ c86c65c522a81bd55ddb77c6c69e53e3 3319 main/binary-amd64/Packages
+ 16a70c5815a8ed7b8a2672a7cbc59e10 1643 main/binary-amd64/Packages.gz
  80f65dfa423f9499573ed107b80628d9 94 main/binary-amd64/Release
 SHA1:
- 0131dec61dc443221b71586a885afcc348ab6ab8 971 main/binary-amd64/Packages
- 9f3a2af1446f7fc5b5008c59daea56b89ff12cc1 627 main/binary-amd64/Packages.gz
+ 89813d3f347090cae4bf84fd48d179917a10dff9 3319 main/binary-amd64/Packages
+ 810eb0ffe7690ff70bf5a111dd8319b4f54bb781 1643 main/binary-amd64/Packages.gz
  883d13633266295702b8bd688998016ba59c68b6 94 main/binary-amd64/Release
 SHA256:
- a3d9896b377e84d02e8e017ce6663229f7560af3a3129bda96f2437c787f6d54 971 main/binary-amd64/Packages
- c2a3b1cebb9561e7378649aa28497add7d366a9a83c68a06f05112aa8305d27d 627 main/binary-amd64/Packages.gz
+ 71cc4ea51714934db75ffd4a206ffa7bba46c15ae5f68b6176d9b24eabf6ab5f 3319 main/binary-amd64/Packages
+ d4ef53176953e6ea9b49fc3431903c67cfa83347874943c8ad3e3e9481dc3803 1643 main/binary-amd64/Packages.gz
  8e480eccbdfb0d046aee3dbdd1cea15f5fb3c2a5911d3e9ca2038578b683cb43 94 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEN64ZgTDMEVsbwTnrh+ylglHeeqUFAmslSLoACgkQh+ylglHe
-eqUMrxAAoBYDwEXZCD7yRGjEPZDw62hpsTtmkmTxzwp+mcNbsEjFCwmnpMWYrVJv
-JGSip8QxMtEeg596cZApad8RxTQSPmG8DlFMYOvcl4kMtTyWmX2iQJo/3uI2hI33
-pj6u2cdPMVglrHSignhwK25IaRXHzdSW79NifCzG5OclV86VfKg1sZR85nsBZZKV
-+8ttQDiQGfMyPaF6oqrSNFUtzBgcwc1vYjhxSO7A/4Dm9a2CifFnursS7Adzbeyd
-ic2LTpSHaAOgU8ulK18N4X0VhGlzb7Rpgc8rZgYATIEQuGUR9LsPzykrVK9LTkwQ
-qQaea+yHmBD2Ur43QwpiTGWdZ7UEbqoa1urxLXb8URw15oFSpC4QqvTU+v13wg3l
-E9Ofq31JfEPncp78Vi3kavMuotfQMSYxGH25GJu6+o86FDnyalaGtp7sm0Yxy+az
-SH5Gz3cNlbBTKnuj8Vxm4qEoRhxs0/IndoPa0oPzFDOFB+MsC5FVE8RNhTeS6She
-TU6GktI8FNvflZ9Qalf+aifOZILJZUV2RtdfV+w7LYWRpHQS1sUVAZJ8SwAcpoFO
-YnwEb1QY9CfnT/UDzGin/XLg+WDT26Z/IfUlxUrK5c8sWfUO+tLd+dTKBac134LQ
-KPsoUqkhDpAE/ji4oZwgOHjI5Q3HpwNfAWbOCyNB7av5hRshJo4=
-=0wDa
+iQIzBAEBCgAdFiEEN64ZgTDMEVsbwTnrh+ylglHeeqUFAmsliVcACgkQh+ylglHe
+eqUDhQ/+LH3ijmCVi0sS4ntFU/cHDdBVPgGOKEAQkHmPNazabwKRusscF+VNeHS7
+LZhwMwbVs4ArQ/djZn8K/NH7RfrbTyCUvKkp6RPrtPPpTPzpl/RbiC8aBIe5hgzV
+vWXujLDFY9VXm9lEbSZAJWxisPPRchF2ThHM32CAM/N4reGnTPImzIzLIjrv+kE6
+EFCsFTWNDakg6KNVqaJznXfCscM1wik67Ga4MQ4i3EGohWR62QfDFTN3iNV1EEJl
+bzAYrT32Rp4iSmam1MCsrz5+qA0DTeTioqI8ODW8M2q0pXNQX2/CvostOPqdz5Q6
+DzX/Is1VeI2aVwrPKKFoyg5AwUnncWv4rm0JcbJKXhG+qOPB2Z0Cw/TOFJ4ZZ8IW
+OChgWRHQZiL6TCOh20TZndwv/FkJiS9ztmjvKw3DI/GzJ5RZBtWldtHRCKPe7zE8
++/nftZ8wIgwZfWaZg7VjXfdZxw5fJxLi7JSw+ACVLvRqFwG1vR5xKSCm8DTjR5Aq
+HmuYCVvxJdYcNEPIlFE7a+qOLu5ppB+bac1e8FUBwxYDn4kPpr5Zdez6ZMlCUH5G
+V8tS39VNSDkHvIvZ6RtHHNrlNvnS3WgQWSvQqbbDkgvAP1GbSxUoRMF1zlRG8qNx
+52rcLd0dp/T7SmoXcWPQdsK0wJ1yt9yLuJcixWtMfdR9DQ1wB4E=
+=uRar
 -----END PGP SIGNATURE-----

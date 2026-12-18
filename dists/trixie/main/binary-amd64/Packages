@@ -1,5 +1,5 @@
 Package: betoos-base
-Version: 1.2.0~beta.2
+Version: 1.3.0~beta.1
 Architecture: all
 Maintainer: BetoOS <amatac96@users.noreply.github.com>
 Protected: yes
@@ -7,11 +7,11 @@ Depends: base-files, bash, procps, iproute2, systemd, apt, ufw, unattended-upgra
 Homepage: https://amatac96.github.io/betoos-apt/
 Priority: important
 Section: admin
-Filename: pool/main/b/betoos-base/betoos-base_1.2.0~beta.2_all.deb
-Size: 51396
-SHA256: fff74083e0e4b6bd2129c094479a049424feab7e10a825be7b640af2e289b9be
-SHA1: 68cc02f1024dbae434d3ed16d00e1d00ccdb392a
-MD5sum: 6f0c9f7b629290faffdd9e9b983c5eb9
+Filename: pool/main/b/betoos-base/betoos-base_1.3.0~beta.1_all.deb
+Size: 56748
+SHA256: 17909a9bc2e11a802a5acec94bce99e4dae2d6f405098341e1d7a1e52872cd82
+SHA1: 9bd91993569cac7cea1cd4c5f19610428d82fb24
+MD5sum: 4e8d76df20946970d877cc836fe99440
 Description: BetoOS identity, base settings and the 'beto' command
  Provides the BetoOS identity (os-release, banner, login screens and
  boot menu), the 'beto' command line tool and the BetoOS base settings:
@@ -20,4 +20,52 @@ Description: BetoOS identity, base settings and the 'beto' command
  repository.
  .
  BetoOS — built on Debian.
+
+Package: betoos-desktop
+Version: 1.3.0~beta.1
+Architecture: all
+Maintainer: BetoOS <amatac96@users.noreply.github.com>
+Depends: betoos-base (>= 1.3.0~beta.1), betoos-icons,
+ gnome-shell, gdm3, gnome-session, gnome-control-center, xwayland,
+ xdg-desktop-portal-gnome, xdg-user-dirs-gtk, gnome-keyring, gnome-shell-extension-dash-to-panel, gnome-shell-extension-dashtodock,
+ nautilus, gnome-console, gnome-text-editor, loupe, papers, showtime, gnome-calculator, simple-scan,
+ firefox-esr, gnome-software, gnome-software-plugin-flatpak, flatpak,
+ network-manager, bluez, gnome-bluetooth-sendto, pipewire-audio, wireplumber, rtkit, libcanberra-pulse,
+ power-profiles-daemon, switcheroo-control, bolt, iio-sensor-proxy,
+ cups, cups-pk-helper, system-config-printer-common, ipp-usb, sane-airscan, gvfs-backends, udisks2, unzip,
+ fonts-inter, fonts-jetbrains-mono, fonts-noto-color-emoji,
+ at-spi2-core, dconf-cli, python3-gi, gir1.2-adw-1, gir1.2-gtk-4.0
+Recommends: printer-driver-all
+Homepage: https://amatac96.github.io/betoos-apt/
+Priority: optional
+Section: x11
+Filename: pool/main/b/betoos-desktop/betoos-desktop_1.3.0~beta.1_all.deb
+Size: 12012
+SHA256: 8a08043906aa2334246efa0c5602eae47ed02422d0ffa057a7393bf94561ab5a
+SHA1: 2e3c9418653b49c17f38583ba0ded47c5c950468
+MD5sum: f8f0f0d42d15cbe1a4e0e924094bf514
+Description: BetoOS Desktop: an optional desktop for BetoOS
+ GNOME with the BetoOS look: a bar along the bottom (or a dock), simple
+ transparency, Reversal icons, the Inter font and dark green colors, plus
+ the BetoOS app (system, network, firewall, updates, backups, AzulDB and
+ appearance in one window). Install and remove it with
+ sudo beto install desktop / sudo beto remove desktop.
+ .
+ BetoOS — built on Debian.
+
+Package: betoos-icons
+Version: 2026.03.17-1
+Architecture: all
+Maintainer: BetoOS <amatac96@users.noreply.github.com>
+Homepage: https://github.com/yeyushengfan258/Reversal-icon-theme
+Priority: optional
+Section: x11
+Filename: pool/main/b/betoos-icons/betoos-icons_2026.03.17-1_all.deb
+Size: 5321208
+SHA256: 19a300e38997a7bf8c48e8fc4527038009f7673e90bf7538f74ecfd9e7b728c3
+SHA1: b3b367cbff401a8c0d9379cf5f7f2b6f72729e00
+MD5sum: 4cda4afe84bbffda7c63bcf7648837c7
+Description: Reversal icon theme (green) for BetoOS Desktop
+ The Reversal icon theme by yeyushengfan258, green variant, unchanged.
+ Licensed under the GPL-3.0.
 
